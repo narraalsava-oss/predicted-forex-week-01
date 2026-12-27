@@ -1,0 +1,1 @@
+{"description":"Volatility-targeted major-pair FX basket with hard daily locks for predicted-forex-week-01","name":"harborline-fx-steady","private":true,"scripts":{"bot":"node bot.mjs","selftest":"FX_SELFTEST=1 node bot.mjs"},"type":"module","version":"1.0.0"}
